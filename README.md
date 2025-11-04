@@ -1,0 +1,1 @@
+Program ini digunakan untuk menghitung nilai rata-rata jadi pengguna akan diminta untuk meng input jumlah siswa dan nilai siswa lalu program akan menghitung rata-rata secara otomatis dan kemudian nilai rata-rata akan muncul dilayar pengguna
